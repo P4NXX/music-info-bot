@@ -1,0 +1,24 @@
+# 🎵 Music Info Bot
+
+A Telegram bot that lets you search for songs, get artist details, and download audio using YouTube or other APIs.
+
+## 🚀 Features
+- Search for songs by name  
+- Fetch artist, album, and release info  
+- Download audio directly  
+- Works in private chat and groups  
+- Admin-only broadcast system  
+
+## 🧠 Commands
+| Command | Description |
+|----------|-------------|
+| `/start` | Start the bot |
+| `/song <name>` | Search and get song info |
+| `/broadcast` | (Admin only) Send a message to all users |
+
+## ⚙️ Setup
+
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/P4NXX/music-info-bot.git
+   cd music-info-bot
